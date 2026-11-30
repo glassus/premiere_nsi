@@ -5415,6 +5415,14 @@ Nommons <code>&amp;</code> l'opérateur de conjonction entre nombres binaires (v
 <summary>Correction Q1.a.</summary>
 <p>Une adresse IPv4 se code à l'aide de 4 octets.</p>
 </details>
+<details class="success">
+<summary>Correction Q1.b.</summary>
+<p>Le PC3 a pour adresse <code>172.150.4.30 / 24</code>. Cela signfie que son masque, en notation CIDR, est 24. Ses 24 premiers bits sont donc à 1. Cela correspond au masque <code>255.255.255.0</code> en notation décimale.</p>
+</details>
+<details class="success">
+<summary>Correction Q2.</summary>
+<p><img alt="image" class="center" src="../data/ex5LR2022.png" /></p>
+</details>
 </details>
 <h4 id="213-coherence-entre-les-deux-explications">2.1.3 Cohérence entre les deux explications<a class="headerlink" href="#213-coherence-entre-les-deux-explications" title="Permanent link">⚓︎</a></h4>
 <p>Lorsqu'un masque de sous-réseau est égal à <code>255.255.255.0</code>, l'opération de conjonction <code>&amp;</code> avec chaque IP ne laissera intacts que les 3 premiers octets, le dernier sera égal à 0. Donc si deux adresses s'écrivent <code>A.B.C.X</code> et   <code>A.B.C.Y</code>, elles appartiendront forcément au même sous-réseau (typiquement, c'est le cas de <code>192.168.0.33</code> et <code>192.168.0.1</code>).</p>
@@ -5555,7 +5563,7 @@ La machine qui assure ce rôle d'annuaire entre les serveurs web et leur adresse
     <span class="md-icon" title="Dernière mise à jour">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="30 novembre 2026 07:47:07 UTC">30 novembre 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="30 novembre 2026 08:05:46 UTC">30 novembre 2026</span>
   </span>
 
     
