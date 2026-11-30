@@ -143,7 +143,7 @@ Conclusion : les machines A et B sont sous le même sous-réseau, mais pas la ma
         
 
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction Q1.b.\" 
         Le PC3 a pour adresse ```172.150.4.30 / 24```. Cela signfie que son masque, en notation CIDR, est 24. Ses 24 premiers bits sont donc à 1. Cela correspond au masque ```255.255.255.0``` en notation décimale.
@@ -153,7 +153,7 @@ Conclusion : les machines A et B sont sous le même sous-réseau, mais pas la ma
 
         
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction Q2.\" 
         ![image](data/ex5LR2022.png){: .center}
