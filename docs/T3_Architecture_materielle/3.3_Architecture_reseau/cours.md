@@ -131,7 +131,7 @@ Conclusion : les machines A et B sont sous le même sous-réseau, mais pas la ma
     Faire les questions **Q1.** et **Q2.** de l'exercice 5 du sujet [La Réunion J1 2022](https://glassus.github.io/terminale_nsi/T6_Annales/data/2022/2022_LeReunion_J1.pdf){. target="_blank"}
 
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction Q1.a.\" 
         Une adresse IPv4 se code à l'aide de 4 octets.
