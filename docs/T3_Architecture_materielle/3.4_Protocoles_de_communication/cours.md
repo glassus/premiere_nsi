@@ -230,7 +230,7 @@ En suivant le même principe, la machine ```192.168.1.1 ``` pourra envoyer son _
     }}
 
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction P2.Q3.\" 
         Le serveur web accède à internet via le routeur 2, dont l'adresse sur le réseau services est ```192.168.254.2```. C'est donc cette adresse qui est l'adresse de passerelle pour le serveur web.
