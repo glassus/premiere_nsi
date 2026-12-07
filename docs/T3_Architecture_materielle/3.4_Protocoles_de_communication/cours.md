@@ -215,7 +215,7 @@ En suivant le même principe, la machine ```192.168.1.1 ``` pourra envoyer son _
     correction(True,
     """
     ??? success \"Correction P2.Q1.\" 
-        Le réseau services a pour adresse IP ```195.168.254.0```.
+        Le réseau services a pour adresse IP ```192.168.254.0```.
     """
     )
     }}
