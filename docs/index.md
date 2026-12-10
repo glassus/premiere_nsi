@@ -47,6 +47,8 @@
 #}
 
 !!! note ":star: Thème en cours d'étude :star: "
+    - [Enigme XOR](./T2_Representation_des_donnees/2.5_Booleens/enigme/)
+    - [Booléens](./T2_Representation_des_donnees/2.5_Booleens/cours/)
     - [Protocoles de communication](./T3_Architecture_materielle/3.4_Protocoles_de_communication/cours/)
     - [Architecture réseau](./T3_Architecture_materielle/3.3_Architecture_reseau/cours/)
     - [Requêtes GET et POST ](./T6_IHM_Web/6.3_Get_Post_Formulaires/cours/)
