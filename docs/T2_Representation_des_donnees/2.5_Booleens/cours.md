@@ -295,7 +295,7 @@ Les fonctions NAND ET NOR sont dites **universelles** : chacune d'entre elles pe
     **Q1.** Réaliser la porte AND (avec que des NAND...)
 
     {{
-    correction(True,
+    correction(False,
     """
     ??? success \"Correction\" 
         ![image](data/nand_and.png){: .center}
@@ -307,7 +307,7 @@ Les fonctions NAND ET NOR sont dites **universelles** : chacune d'entre elles pe
     **Q2.** Réaliser la porte OR (avec que des NAND...)
 
     {{
-    correction(True,
+    correction(False,
     """
     ??? success \"Correction\" 
         ![image](data/nand_or.png){: .center}
@@ -345,7 +345,7 @@ Les fonctions NAND ET NOR sont dites **universelles** : chacune d'entre elles pe
     ```
     
     {{
-    correction(True,
+    correction(False,
     """
     ??? success \"Correction\" 
         ```python
@@ -439,7 +439,7 @@ Pour comprendre ces résultats, il faut travailler en binaire. Voici les mêmes 
     **Q1.** Écrire une fonction ```chiffre``` qui prendra en paramètre un mot ```mot_clair``` et un mot de passe ```cle``` **de même taille** que ```mot_clair``` et qui renvoie la chaîne de caractères obtenue en XORant ```mot_clair``` avec ```cle```.
 
     {{
-    correction(True,
+    correction(False,
     """
     ??? success \"Correction\" 
         ```python linenums='1'
