@@ -459,7 +459,7 @@ Pour comprendre ces résultats, il faut travailler en binaire. Voici les mêmes 
     **Q2.** Chiffrer le mot `"BONJOUR"` avec la clé `"MAURIAC"`.
 
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction\" 
         ```python
@@ -474,7 +474,7 @@ Pour comprendre ces résultats, il faut travailler en binaire. Voici les mêmes 
     **Q3.** Reprendre la chaîne de caractères précédemment obtenue et la rechiffrer à nouveau avec la clé `"MAURIAC"`. Que constate-t-on ? Etait-ce prévisible ?
 
     {{
-    correction(False,
+    correction(True,
     """
     ??? success \"Correction\" 
         ```python
