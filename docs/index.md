@@ -47,6 +47,7 @@
 #}
 
 !!! note ":star: Thème en cours d'étude :star: "
+    - [Extremums et moyennes](./T4_Algorithmique/4.1_Extremums_et_moyennes/cours/)
     - [Enigme XOR](./T2_Representation_des_donnees/2.5_Booleens/enigme/)
     - [Booléens](./T2_Representation_des_donnees/2.5_Booleens/cours/)
     - [Protocoles de communication](./T3_Architecture_materielle/3.4_Protocoles_de_communication/cours/)
