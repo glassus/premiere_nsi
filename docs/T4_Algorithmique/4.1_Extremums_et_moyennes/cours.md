@@ -33,7 +33,7 @@ La fonction ```recherche_max``` prend un tableau ```tab```  en entrée et renvoi
 ## 2. Algorithme de calcul de moyenne
 La fonction ```moyenne``` prend un tableau ```tab``` en entrée et renvoie la valeur moyenne de ce tableau.
 
-{#
+
 !!! note "Calcul de moyenne :heart:"
     ```python
     def moyenne(tab):
@@ -50,7 +50,7 @@ La fonction ```moyenne``` prend un tableau ```tab``` en entrée et renvoie la va
 >>> moyenne([4, 3, 8, 1])
   4.0
 ```
-#}
+
 
 ## 3. Algorithme de recherche d'occurrence
 
