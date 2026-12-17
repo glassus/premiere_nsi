@@ -189,7 +189,19 @@ Dans ce cas, c'est souvent une très bonne nouvelle.
 
 Observons l'accès au 1er élément d'une liste :
 
+```python
+def premier_element(tab):
+    return tab[0]
 
+import time
+t0 = time.time()
+premier_element([2,5,6,2,5,6,7,7])
+print("temps :", time.time()-t0)
+t0 = time.time()
+premier_element([2,5,6,2,5,6,7,7,3,5,65,324,5,324,54])
+print("temps :", time.time()-t0)
+
+```
 
 !!! note "Complexité constante :heart:"
     Les expressions suivantes sont équivalentes :
