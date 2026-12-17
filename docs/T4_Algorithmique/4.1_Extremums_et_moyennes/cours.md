@@ -8,7 +8,7 @@
 ## 1. Algorithme de recherche de maximum
 La fonction ```recherche_max``` prend un tableau ```tab```  en entrée et renvoie la valeur maximale de ce tableau.
 
-{#
+
 !!! note "Recherche de maximum :heart:"
     ```python
     def recherche_max(tab):
@@ -27,7 +27,7 @@ La fonction ```recherche_max``` prend un tableau ```tab```  en entrée et renvoi
 >>> recherche_max([4, 3, 8, 1])
   8
 ```
-#}
+
 
 
 ## 2. Algorithme de calcul de moyenne
