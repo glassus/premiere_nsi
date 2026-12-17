@@ -57,7 +57,7 @@ La fonction ```moyenne``` prend un tableau ```tab``` en entrée et renvoie la va
 La fonction ```recherche_occurrence``` prend un élément ```elt``` et un tableau ```tab``` en entrées et renvoie un tableau (éventuellement vide) contenant les indices d'apparition de l'élément ```elt``` dans ```tab``` .
 
 
-{#
+
 
 !!! note "Recherche d'occurrence :heart:"
     ```python
@@ -79,4 +79,3 @@ La fonction ```recherche_occurrence``` prend un élément ```elt``` et un tablea
 >>> recherche_occurrence(7, [1, 6, 3, 8, 3, 2])
 []
 ```
-#}
